@@ -1,0 +1,432 @@
+2026-08-30 11:27:51,663 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-30 11:27:51,663 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-30 11:27:51,892 | ERROR | Google API HTTP error: unknown
+2026-08-30 11:27:51,892 | ERROR | Google API failed: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 475, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-30 11:27:51,895 | WARNING | Using icrawler fallback.
+2026-08-30 11:27:51,896 | INFO | start crawling...
+2026-08-30 11:27:51,896 | INFO | starting 1 feeder threads...
+2026-08-30 11:27:51,896 | INFO | thread feeder-001 exit
+2026-08-30 11:27:51,896 | INFO | starting 1 parser threads...
+2026-08-30 11:27:51,897 | INFO | starting 1 downloader threads...
+2026-08-30 11:27:52,104 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-30 11:27:56,902 | INFO | no more download task for thread downloader-001
+2026-08-30 11:27:56,902 | INFO | thread downloader-001 exit
+2026-08-30 11:27:56,913 | INFO | Crawling task done!
+2026-08-30 11:27:56,913 | INFO | icrawler fallback completed.
+2026-08-30 11:27:56,915 | INFO | Image Downloader finished.
+2026-08-30 11:34:09,257 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-30 11:34:09,257 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-30 11:34:10,520 | ERROR | Google API HTTP error: unknown
+2026-08-30 11:34:10,521 | ERROR | Google API failed: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 475, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-30 11:34:10,527 | WARNING | Using icrawler fallback.
+2026-08-30 11:34:10,528 | INFO | start crawling...
+2026-08-30 11:34:10,528 | INFO | starting 1 feeder threads...
+2026-08-30 11:34:10,529 | INFO | thread feeder-001 exit
+2026-08-30 11:34:10,529 | INFO | starting 1 parser threads...
+2026-08-30 11:34:10,531 | INFO | starting 1 downloader threads...
+2026-08-30 11:34:10,762 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-30 11:34:15,536 | INFO | no more download task for thread downloader-001
+2026-08-30 11:34:15,537 | INFO | thread downloader-001 exit
+2026-08-30 11:34:15,548 | INFO | Crawling task done!
+2026-08-30 11:34:15,548 | INFO | icrawler fallback completed.
+2026-08-30 11:34:15,553 | INFO | Image Downloader finished.
+2026-08-30 11:42:03,577 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-30 11:42:03,577 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-30 11:42:04,019 | ERROR | Google API HTTP error: unknown
+2026-08-30 11:42:04,020 | ERROR | Google API failed: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-30 11:42:04,024 | WARNING | Using icrawler fallback.
+2026-08-30 11:42:04,025 | INFO | start crawling...
+2026-08-30 11:42:04,025 | INFO | starting 1 feeder threads...
+2026-08-30 11:42:04,026 | INFO | thread feeder-001 exit
+2026-08-30 11:42:04,026 | INFO | starting 1 parser threads...
+2026-08-30 11:42:04,027 | INFO | starting 4 downloader threads...
+2026-08-30 11:42:04,405 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-30 11:42:09,033 | INFO | no more download task for thread downloader-001
+2026-08-30 11:42:09,033 | INFO | no more download task for thread downloader-002
+2026-08-30 11:42:09,034 | INFO | thread downloader-001 exit
+2026-08-30 11:42:09,033 | INFO | no more download task for thread downloader-004
+2026-08-30 11:42:09,033 | INFO | no more download task for thread downloader-003
+2026-08-30 11:42:09,035 | INFO | thread downloader-004 exit
+2026-08-30 11:42:09,034 | INFO | thread downloader-002 exit
+2026-08-30 11:42:09,035 | INFO | thread downloader-003 exit
+2026-08-30 11:42:09,043 | INFO | Crawling task done!
+2026-08-30 11:42:09,044 | INFO | icrawler fallback completed.
+2026-08-30 11:42:09,047 | INFO | Image Downloader finished.
+2026-08-30 11:42:41,710 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-30 11:42:41,710 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-30 11:42:41,882 | ERROR | Google API HTTP error: unknown
+2026-08-30 11:42:41,882 | ERROR | Google API failed: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyXXXXXXXXXXXX&cx=XXXXXXXXXXXX&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-30 11:42:41,884 | WARNING | Using icrawler fallback.
+2026-08-30 11:42:41,884 | INFO | start crawling...
+2026-08-30 11:42:41,884 | INFO | starting 1 feeder threads...
+2026-08-30 11:42:41,885 | INFO | thread feeder-001 exit
+2026-08-30 11:42:41,885 | INFO | starting 1 parser threads...
+2026-08-30 11:42:41,885 | INFO | starting 4 downloader threads...
+2026-08-30 11:42:42,101 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-30 11:42:46,891 | INFO | no more download task for thread downloader-001
+2026-08-30 11:42:46,891 | INFO | no more download task for thread downloader-002
+2026-08-30 11:42:46,891 | INFO | no more download task for thread downloader-004
+2026-08-30 11:42:46,891 | INFO | thread downloader-004 exit
+2026-08-30 11:42:46,891 | INFO | no more download task for thread downloader-003
+2026-08-30 11:42:46,891 | INFO | thread downloader-001 exit
+2026-08-30 11:42:46,891 | INFO | thread downloader-002 exit
+2026-08-30 11:42:46,891 | INFO | thread downloader-003 exit
+2026-08-30 11:42:46,911 | INFO | Crawling task done!
+2026-08-30 11:42:46,912 | INFO | icrawler fallback completed.
+2026-08-30 11:42:46,913 | INFO | Image Downloader finished.
+2026-08-30 12:02:32,791 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-30 12:02:32,791 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-30 12:02:32,990 | ERROR | Google API HTTP error: unknown
+2026-08-30 12:02:32,990 | ERROR | Google API failed: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAhl9pD0rkXyyu2yTEjCorL7xp9Xqh8enQ&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAhl9pD0rkXyyu2yTEjCorL7xp9Xqh8enQ&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-30 12:02:32,994 | WARNING | Using icrawler fallback.
+2026-08-30 12:02:32,994 | INFO | start crawling...
+2026-08-30 12:02:32,994 | INFO | starting 1 feeder threads...
+2026-08-30 12:02:32,995 | INFO | thread feeder-001 exit
+2026-08-30 12:02:32,995 | INFO | starting 1 parser threads...
+2026-08-30 12:02:32,996 | INFO | starting 4 downloader threads...
+2026-08-30 12:02:33,202 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-30 12:02:37,999 | INFO | no more download task for thread downloader-001
+2026-08-30 12:02:38,000 | INFO | thread downloader-001 exit
+2026-08-30 12:02:38,001 | INFO | no more download task for thread downloader-002
+2026-08-30 12:02:38,001 | INFO | thread downloader-002 exit
+2026-08-30 12:02:38,001 | INFO | no more download task for thread downloader-003
+2026-08-30 12:02:38,002 | INFO | thread downloader-003 exit
+2026-08-30 12:02:38,002 | INFO | no more download task for thread downloader-004
+2026-08-30 12:02:38,002 | INFO | thread downloader-004 exit
+2026-08-30 12:02:38,017 | INFO | Crawling task done!
+2026-08-30 12:02:38,017 | INFO | icrawler fallback completed.
+2026-08-30 12:02:38,021 | INFO | Image Downloader finished.
+2026-08-30 12:04:24,987 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-30 12:04:24,987 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-30 12:04:25,193 | ERROR | Google API HTTP error: unknown
+2026-08-30 12:04:25,193 | ERROR | Google API failed: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAhl9pD0rkXyyu2yTEjCorL7xp9Xqh8enQ&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAhl9pD0rkXyyu2yTEjCorL7xp9Xqh8enQ&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-30 12:04:25,197 | WARNING | Using icrawler fallback.
+2026-08-30 12:04:25,197 | INFO | start crawling...
+2026-08-30 12:04:25,197 | INFO | starting 1 feeder threads...
+2026-08-30 12:04:25,197 | INFO | thread feeder-001 exit
+2026-08-30 12:04:25,197 | INFO | starting 1 parser threads...
+2026-08-30 12:04:25,198 | INFO | starting 4 downloader threads...
+2026-08-30 12:04:25,390 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-30 12:04:30,204 | INFO | no more download task for thread downloader-001
+2026-08-30 12:04:30,204 | INFO | no more download task for thread downloader-002
+2026-08-30 12:04:30,204 | INFO | thread downloader-002 exit
+2026-08-30 12:04:30,204 | INFO | no more download task for thread downloader-004
+2026-08-30 12:04:30,205 | INFO | thread downloader-004 exit
+2026-08-30 12:04:30,204 | INFO | no more download task for thread downloader-003
+2026-08-30 12:04:30,204 | INFO | thread downloader-001 exit
+2026-08-30 12:04:30,205 | INFO | thread downloader-003 exit
+2026-08-30 12:04:30,224 | INFO | Crawling task done!
+2026-08-30 12:04:30,224 | INFO | icrawler fallback completed.
+2026-08-30 12:04:30,226 | INFO | Image Downloader finished.
+2026-08-31 13:43:19,273 | INFO | Starting Image Downloader | query=tiger | count=3
+2026-08-31 13:43:19,274 | INFO | Searching Google Images | query=tiger | requested=3
+2026-08-31 13:43:19,467 | ERROR | Google API HTTP error: unknown
+2026-08-31 13:43:19,467 | ERROR | Google API failed: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAhl9pD0rkXyyu2yTEjCorL7xp9Xqh8enQ&cx=e226cb5e8730d4ff0&q=tiger&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAhl9pD0rkXyyu2yTEjCorL7xp9Xqh8enQ&cx=e226cb5e8730d4ff0&q=tiger&searchType=image&num=3&start=1&safe=active
+2026-08-31 13:43:19,470 | WARNING | Using icrawler fallback.
+2026-08-31 13:43:19,470 | INFO | start crawling...
+2026-08-31 13:43:19,470 | INFO | starting 1 feeder threads...
+2026-08-31 13:43:19,471 | INFO | thread feeder-001 exit
+2026-08-31 13:43:19,471 | INFO | starting 1 parser threads...
+2026-08-31 13:43:19,472 | INFO | starting 4 downloader threads...
+2026-08-31 13:43:19,676 | INFO | parsing result page https://www.google.com/search?q=tiger&ijn=0&start=0&tbs=&tbm=isch
+2026-08-31 13:43:24,477 | INFO | no more download task for thread downloader-001
+2026-08-31 13:43:24,478 | INFO | no more download task for thread downloader-003
+2026-08-31 13:43:24,478 | INFO | thread downloader-003 exit
+2026-08-31 13:43:24,478 | INFO | no more download task for thread downloader-004
+2026-08-31 13:43:24,478 | INFO | thread downloader-001 exit
+2026-08-31 13:43:24,478 | INFO | no more download task for thread downloader-002
+2026-08-31 13:43:24,479 | INFO | thread downloader-002 exit
+2026-08-31 13:43:24,479 | INFO | thread downloader-004 exit
+2026-08-31 13:43:24,487 | INFO | Crawling task done!
+2026-08-31 13:43:24,487 | INFO | icrawler fallback completed.
+2026-08-31 13:43:24,492 | INFO | Image Downloader finished.
+2026-08-31 13:57:04,008 | INFO | Starting Image Downloader | query=tiger | count=3
+2026-08-31 13:57:04,008 | INFO | Searching Google Images | query=tiger | requested=3
+2026-08-31 13:57:04,434 | ERROR | Google API HTTP error: unknown
+2026-08-31 13:57:04,435 | ERROR | Google API failed: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAUrkgNOCQTIHSsaMY3gGn7QgffyOVgxYQ&cx=e226cb5e8730d4ff0&q=tiger&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAUrkgNOCQTIHSsaMY3gGn7QgffyOVgxYQ&cx=e226cb5e8730d4ff0&q=tiger&searchType=image&num=3&start=1&safe=active
+2026-08-31 13:57:04,440 | WARNING | Using icrawler fallback.
+2026-08-31 13:57:04,441 | INFO | start crawling...
+2026-08-31 13:57:04,441 | INFO | starting 1 feeder threads...
+2026-08-31 13:57:04,441 | INFO | thread feeder-001 exit
+2026-08-31 13:57:04,441 | INFO | starting 1 parser threads...
+2026-08-31 13:57:04,442 | INFO | starting 4 downloader threads...
+2026-08-31 13:57:04,834 | INFO | parsing result page https://www.google.com/search?q=tiger&ijn=0&start=0&tbs=&tbm=isch
+2026-08-31 13:57:09,448 | INFO | no more download task for thread downloader-001
+2026-08-31 13:57:09,449 | INFO | thread downloader-001 exit
+2026-08-31 13:57:09,449 | INFO | no more download task for thread downloader-002
+2026-08-31 13:57:09,449 | INFO | no more download task for thread downloader-004
+2026-08-31 13:57:09,449 | INFO | no more download task for thread downloader-003
+2026-08-31 13:57:09,471 | INFO | thread downloader-003 exit
+2026-08-31 13:57:09,470 | INFO | thread downloader-002 exit
+2026-08-31 13:57:09,471 | INFO | thread downloader-004 exit
+2026-08-31 13:57:10,476 | INFO | Crawling task done!
+2026-08-31 13:57:10,476 | INFO | icrawler fallback completed.
+2026-08-31 13:57:10,481 | INFO | Image Downloader finished.
+2026-08-31 14:01:38,654 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-31 14:01:38,655 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-31 14:01:38,914 | ERROR | Google API HTTP error: unknown
+2026-08-31 14:01:38,914 | ERROR | Google API failed: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAUrkgNOCQTIHSsaMY3gGn7QgffyOVgxYQ&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyAUrkgNOCQTIHSsaMY3gGn7QgffyOVgxYQ&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-31 14:01:38,918 | WARNING | Using icrawler fallback.
+2026-08-31 14:01:38,918 | INFO | start crawling...
+2026-08-31 14:01:38,918 | INFO | starting 1 feeder threads...
+2026-08-31 14:01:38,919 | INFO | thread feeder-001 exit
+2026-08-31 14:01:38,919 | INFO | starting 1 parser threads...
+2026-08-31 14:01:38,920 | INFO | starting 4 downloader threads...
+2026-08-31 14:01:39,167 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-31 14:01:43,925 | INFO | no more download task for thread downloader-004
+2026-08-31 14:01:43,925 | INFO | no more download task for thread downloader-001
+2026-08-31 14:01:43,926 | INFO | thread downloader-001 exit
+2026-08-31 14:01:43,926 | INFO | thread downloader-004 exit
+2026-08-31 14:01:43,926 | INFO | no more download task for thread downloader-002
+2026-08-31 14:01:43,927 | INFO | thread downloader-002 exit
+2026-08-31 14:01:43,926 | INFO | no more download task for thread downloader-003
+2026-08-31 14:01:43,927 | INFO | thread downloader-003 exit
+2026-08-31 14:01:43,943 | INFO | Crawling task done!
+2026-08-31 14:01:43,943 | INFO | icrawler fallback completed.
+2026-08-31 14:01:43,946 | INFO | Image Downloader finished.
+2026-08-31 14:05:18,665 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-31 14:05:18,665 | INFO | Searching Google Images | query=sunset | requested=3
+2026-08-31 14:05:18,898 | ERROR | Google API HTTP error: unknown
+2026-08-31 14:05:18,899 | ERROR | Google API failed: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyD7sL050GAC2IkdgNPsGGKjSIh-VPru7D8&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+Traceback (most recent call last):
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 478, in run
+    google_count = self.download_from_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 377, in download_from_google
+    urls = self.search_google()
+  File "/Users/karnenavyasri/Google Image Downloader/image_downloader.py", line 140, in search_google
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/karnenavyasri/Google Image Downloader/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.googleapis.com/customsearch/v1?key=AIzaSyD7sL050GAC2IkdgNPsGGKjSIh-VPru7D8&cx=e226cb5e8730d4ff0&q=sunset&searchType=image&num=3&start=1&safe=active
+2026-08-31 14:05:18,901 | WARNING | Using icrawler fallback.
+2026-08-31 14:05:18,902 | INFO | start crawling...
+2026-08-31 14:05:18,902 | INFO | starting 1 feeder threads...
+2026-08-31 14:05:18,902 | INFO | thread feeder-001 exit
+2026-08-31 14:05:18,903 | INFO | starting 1 parser threads...
+2026-08-31 14:05:18,904 | INFO | starting 4 downloader threads...
+2026-08-31 14:05:19,120 | INFO | parsing result page https://www.google.com/search?q=sunset&ijn=0&start=0&tbs=&tbm=isch
+2026-08-31 14:05:23,909 | INFO | no more download task for thread downloader-002
+2026-08-31 14:05:23,909 | INFO | no more download task for thread downloader-004
+2026-08-31 14:05:23,909 | INFO | thread downloader-004 exit
+2026-08-31 14:05:23,909 | INFO | no more download task for thread downloader-001
+2026-08-31 14:05:23,910 | INFO | thread downloader-001 exit
+2026-08-31 14:05:23,909 | INFO | no more download task for thread downloader-003
+2026-08-31 14:05:23,909 | INFO | thread downloader-002 exit
+2026-08-31 14:05:23,910 | INFO | thread downloader-003 exit
+2026-08-31 14:05:23,925 | INFO | Crawling task done!
+2026-08-31 14:05:23,926 | INFO | icrawler fallback completed.
+2026-08-31 14:05:23,928 | INFO | Image Downloader finished.
+2026-08-31 14:09:54,033 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-31 14:09:54,033 | INFO | Searching images | query=sunset | requested=3
+2026-08-31 14:09:54,450 | INFO | Error in engine duckduckgo: DDGSException("RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=sunset) > user error: malformed headers')")
+2026-08-31 14:09:54,999 | INFO | response: https://www.bing.com/images/async?q=sunset&async=1&first=1&count=35 200
+2026-08-31 14:09:55,214 | INFO | Image search returned 10 image URLs.
+2026-08-31 14:09:55,214 | INFO | Download attempt | #1 | https://image.cdn2.seaart.ai/2023-06-11/33249485586501/b6fb8ab621937e2a7e7bbefb9b9257b1140e84e0_high.webp
+2026-08-31 14:09:58,690 | INFO | Download successful | downloads/sunset/sunset_1.webp
+2026-08-31 14:09:58,691 | INFO | Download attempt | #2 | https://image-0.uhdpaper.com/b/pc-2k/sunset-beach-sea-scenery-horizon-2k-wallpaper-2560x1440-uhdpaper.com-423.0_b.jpg
+2026-08-31 14:09:59,828 | WARNING | Skipped corrupted/invalid image | https://image-0.uhdpaper.com/b/pc-2k/sunset-beach-sea-scenery-horizon-2k-wallpaper-2560x1440-uhdpaper.com-423.0_b.jpg
+2026-08-31 14:09:59,833 | INFO | Download attempt | #2 | https://wallpaperaccess.com/full/1128330.jpg
+2026-08-31 14:10:01,555 | INFO | Download successful | downloads/sunset/sunset_2.jpg
+2026-08-31 14:10:01,557 | INFO | Download attempt | #3 | https://images.pexels.com/photos/1473080/pexels-photo-1473080.jpeg?cs=srgb&dl=pexels-raybilcliff-1473080.jpg&fm=jpg
+2026-08-31 14:10:01,801 | INFO | Download successful | downloads/sunset/sunset_3.jpg
+2026-08-31 14:10:01,804 | INFO | Image download completed | successful=3 | requested=3
+2026-08-31 14:10:01,804 | INFO | All requested images downloaded successfully.
+2026-08-31 14:10:01,804 | INFO | Image Downloader finished.
+2026-08-31 14:12:51,909 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-31 14:12:51,910 | INFO | Searching images | query=sunset | requested=3
+2026-08-31 14:12:52,967 | INFO | response: https://www.bing.com/images/async?q=sunset&async=1&first=1&count=35 200
+2026-08-31 14:12:53,036 | INFO | Image search returned 10 image URLs.
+2026-08-31 14:12:53,037 | INFO | Download attempt | #1 | https://image.cdn2.seaart.ai/2023-06-11/33249485586501/b6fb8ab621937e2a7e7bbefb9b9257b1140e84e0_high.webp
+2026-08-31 14:12:55,022 | INFO | Download successful | downloads/sunset/sunset_1.webp
+2026-08-31 14:12:55,023 | INFO | Download attempt | #2 | https://images.pexels.com/photos/1473080/pexels-photo-1473080.jpeg?cs=srgb&dl=pexels-raybilcliff-1473080.jpg&fm=jpg
+2026-08-31 14:12:55,219 | INFO | Download successful | downloads/sunset/sunset_2.jpg
+2026-08-31 14:12:55,220 | INFO | Download attempt | #3 | https://get.pxhere.com/photo/sunset-sky-horizon-body-of-water-sea-ocean-sunrise-wave-nature-afterglow-cloud-red-sky-at-morning-evening-wind-wave-water-shore-dusk-morning-coast-beach-sun-calm-dawn-reflection-atmosphere-tide-coastal-and-oceanic-landforms-sunlight-landscape-vacation-tropics-sound-photography-cumulus-bay-headland-meteorological-phenomenon-sand-1593233.jpg
+2026-08-31 14:12:57,792 | INFO | Download successful | downloads/sunset/sunset_3.jpg
+2026-08-31 14:12:57,794 | INFO | Image download completed | successful=3 | requested=3
+2026-08-31 14:12:57,794 | INFO | All requested images downloaded successfully.
+2026-08-31 14:12:57,794 | INFO | Image Downloader finished.
+2026-08-31 14:16:42,544 | INFO | Starting Image Downloader | query=sunset | count=3
+2026-08-31 14:16:42,544 | INFO | Searching images | query=sunset | requested=3
+2026-08-31 14:16:42,914 | INFO | Error in engine duckduckgo: DDGSException("RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=sunset) > user error: malformed headers')")
+2026-08-31 14:16:43,654 | INFO | response: https://www.bing.com/images/async?q=sunset&async=1&first=1&count=35 200
+2026-08-31 14:16:43,670 | INFO | Image search returned 10 image URLs.
+2026-08-31 14:16:43,670 | INFO | Download attempt | #1 | https://image.cdn2.seaart.ai/2023-06-11/33249485586501/b6fb8ab621937e2a7e7bbefb9b9257b1140e84e0_high.webp
+2026-08-31 14:16:44,290 | INFO | Download successful | downloads/sunset/sunset_1.webp
+2026-08-31 14:16:44,291 | INFO | Download attempt | #2 | https://images.pexels.com/photos/1473080/pexels-photo-1473080.jpeg?cs=srgb&dl=pexels-raybilcliff-1473080.jpg&fm=jpg
+2026-08-31 14:16:44,495 | INFO | Download successful | downloads/sunset/sunset_2.jpg
+2026-08-31 14:16:44,496 | INFO | Download attempt | #3 | https://get.pxhere.com/photo/sunset-sky-horizon-body-of-water-sea-ocean-sunrise-wave-nature-afterglow-cloud-red-sky-at-morning-evening-wind-wave-water-shore-dusk-morning-coast-beach-sun-calm-dawn-reflection-atmosphere-tide-coastal-and-oceanic-landforms-sunlight-landscape-vacation-tropics-sound-photography-cumulus-bay-headland-meteorological-phenomenon-sand-1593233.jpg
+2026-08-31 14:16:46,744 | INFO | Download successful | downloads/sunset/sunset_3.jpg
+2026-08-31 14:16:46,745 | INFO | Image download completed | successful=3 | requested=3
+2026-08-31 14:16:46,745 | INFO | All requested images downloaded successfully.
+2026-08-31 14:16:46,745 | INFO | Image Downloader finished.
+2026-08-31 14:17:13,637 | INFO | Starting Image Downloader | query=tiger | count=3
+2026-08-31 14:17:13,637 | INFO | Searching images | query=tiger | requested=3
+2026-08-31 14:17:14,193 | INFO | response: https://www.bing.com/images/async?q=tiger&async=1&first=1&count=35 200
+2026-08-31 14:17:14,279 | INFO | Image search returned 10 image URLs.
+2026-08-31 14:17:14,280 | INFO | Download attempt | #1 | https://images.pexels.com/photos/34268624/pexels-photo-34268624.jpeg?cs=srgb&dl=pexels-graeme-travers-637657729-34268624.jpg&fm=jpg
+2026-08-31 14:17:16,324 | INFO | Download successful | downloads/tiger/tiger_1.jpg
+2026-08-31 14:17:16,325 | INFO | Download attempt | #2 | https://images.pexels.com/photos/16878234/pexels-photo-16878234.jpeg?cs=srgb&dl=pexels-diego-f-parra-33199-16878234.jpg&fm=jpg
+2026-08-31 14:17:17,792 | INFO | Download successful | downloads/tiger/tiger_2.jpg
+2026-08-31 14:17:17,793 | INFO | Download attempt | #3 | https://images.pexels.com/photos/7123239/pexels-photo-7123239.jpeg?cs=srgb&dl=pexels-catherine-harding-wiltshire-35453696-7123239.jpg&fm=jpg
+2026-08-31 14:17:18,282 | INFO | Download successful | downloads/tiger/tiger_3.jpg
+2026-08-31 14:17:18,283 | INFO | Image download completed | successful=3 | requested=3
+2026-08-31 14:17:18,283 | INFO | All requested images downloaded successfully.
+2026-08-31 14:17:18,283 | INFO | Image Downloader finished.
+2026-08-31 14:18:08,390 | INFO | Starting Image Downloader | query=peacock | count=3
+2026-08-31 14:18:08,390 | INFO | Searching images | query=peacock | requested=3
+2026-08-31 14:18:08,732 | INFO | Error in engine duckduckgo: DDGSException("RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=peacock) > user error: malformed headers')")
+2026-08-31 14:18:09,272 | INFO | response: https://www.bing.com/images/async?q=peacock&async=1&first=1&count=35 200
+2026-08-31 14:18:09,393 | INFO | Image search returned 10 image URLs.
+2026-08-31 14:18:09,393 | INFO | Download attempt | #1 | https://static.vecteezy.com/system/resources/previews/055/020/196/non_2x/a-vibrant-peacock-displaying-its-colorful-feathers-amidst-a-floral-background-photo.jpg
+2026-08-31 14:18:09,642 | INFO | Download successful | downloads/peacock/peacock_1.jpg
+2026-08-31 14:18:09,643 | INFO | Download attempt | #2 | https://static.vecteezy.com/system/resources/previews/056/781/454/large_2x/vivid-peacock-displaying-colorful-feathers-in-natural-forest-background-for-nature-and-wildlife-themes-free-photo.jpg
+2026-08-31 14:18:11,490 | INFO | Download successful | downloads/peacock/peacock_2.jpg
+2026-08-31 14:18:11,492 | INFO | Download attempt | #3 | https://i.pinimg.com/736x/0b/c4/bc/0bc4bc3efcc42105e61886b8eaf87e0e.jpg
+2026-08-31 14:18:11,614 | INFO | Download successful | downloads/peacock/peacock_3.jpg
+2026-08-31 14:18:11,615 | INFO | Image download completed | successful=3 | requested=3
+2026-08-31 14:18:11,615 | INFO | All requested images downloaded successfully.
+2026-08-31 14:18:11,615 | INFO | Image Downloader finished.
+2026-08-31 14:18:38,814 | INFO | Starting Image Downloader | query=peacock | count=3
+2026-08-31 14:18:38,814 | INFO | Searching images | query=peacock | requested=3
+2026-08-31 14:18:39,499 | INFO | response: https://www.bing.com/images/async?q=peacock&async=1&first=1&count=35 200
+2026-08-31 14:18:39,595 | INFO | Image search returned 10 image URLs.
+2026-08-31 14:18:39,595 | INFO | Download attempt | #1 | https://static.vecteezy.com/system/resources/previews/055/020/196/non_2x/a-vibrant-peacock-displaying-its-colorful-feathers-amidst-a-floral-background-photo.jpg
+2026-08-31 14:18:39,701 | INFO | Download successful | downloads/peacock/peacock_1.jpg
+2026-08-31 14:18:39,702 | INFO | Download attempt | #2 | https://static.vecteezy.com/system/resources/previews/056/781/454/large_2x/vivid-peacock-displaying-colorful-feathers-in-natural-forest-background-for-nature-and-wildlife-themes-free-photo.jpg
+2026-08-31 14:18:39,903 | INFO | Download successful | downloads/peacock/peacock_2.jpg
+2026-08-31 14:18:39,904 | INFO | Download attempt | #3 | https://i.pinimg.com/736x/0b/c4/bc/0bc4bc3efcc42105e61886b8eaf87e0e.jpg
+2026-08-31 14:18:40,058 | INFO | Download successful | downloads/peacock/peacock_3.jpg
+2026-08-31 14:18:40,060 | INFO | Image download completed | successful=3 | requested=3
+2026-08-31 14:18:40,060 | INFO | All requested images downloaded successfully.
+2026-08-31 14:18:40,060 | INFO | Image Downloader finished.
+2026-08-31 14:21:02,471 | INFO | Starting Image Downloader | query=mountains | count=3
+2026-08-31 14:21:02,471 | INFO | Searching images | query=mountains | requested=3
+2026-08-31 14:21:02,787 | INFO | Error in engine duckduckgo: DDGSException("RequestError: RequestError('error sending request for url (https://duckduckgo.com/?q=mountains) > user error: malformed headers')")
+2026-08-31 14:21:03,409 | INFO | response: https://www.bing.com/images/async?q=mountains&async=1&first=1&count=35 200
+2026-08-31 14:21:03,587 | INFO | Image search returned 10 image URLs.
+2026-08-31 14:21:03,587 | INFO | Download attempt | #1 | https://www.goodfreephotos.com/albums/canada/british-columbia/other-british-columbia/landscape-with-mountains-with-trees-in-british-columbia-canada.jpg
+2026-08-31 14:21:07,345 | INFO | Download successful | downloads/mountains/mountains_1.jpg
+2026-08-31 14:21:07,346 | INFO | Download attempt | #2 | https://wallpapertag.com/wallpaper/full/f/8/c/665152-new-beautiful-mountain-wallpaper-1994x1302-720p.jpg
+2026-08-31 14:21:08,024 | INFO | Download successful | downloads/mountains/mountains_2.jpg
+2026-08-31 14:21:08,025 | INFO | Download attempt | #3 | https://cdn.pixabay.com/photo/2019/11/23/03/08/valley-4646114_1280.jpg
+2026-08-31 14:21:08,403 | INFO | Download successful | downloads/mountains/mountains_3.jpg
+2026-08-31 14:21:08,405 | INFO | Image download completed | successful=3 | requested=3
+2026-08-31 14:21:08,405 | INFO | All requested images downloaded successfully.
+2026-08-31 14:21:08,405 | INFO | Image Downloader finished.
+2026-08-31 14:21:24,336 | INFO | Starting Image Downloader | query=car | count=5
+2026-08-31 14:21:24,337 | INFO | Searching images | query=car | requested=5
+2026-08-31 14:21:25,202 | INFO | response: https://www.bing.com/images/async?q=car&async=1&first=1&count=35 200
+2026-08-31 14:21:25,254 | INFO | Image search returned 15 image URLs.
+2026-08-31 14:21:25,254 | INFO | Download attempt | #1 | https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A5/11864/1721137944455/front-left-side-47.jpg
+2026-08-31 14:21:25,427 | INFO | Download successful | downloads/car/car_1.jpg
+2026-08-31 14:21:25,428 | INFO | Download attempt | #2 | https://www.creativefabrica.com/wp-content/uploads/2023/04/06/futuristic-sports-car-Modern-car-Graphics-66382336-1.jpeg
+2026-08-31 14:21:25,796 | INFO | Download successful | downloads/car/car_2.jpg
+2026-08-31 14:21:25,800 | INFO | Download attempt | #3 | https://imagedelivery.net/_9HgkEhJg3oy5Vq-z9rc6w/da92d8b0-3cf5-4ced-0d9a-8e043bcdfe00/public
+2026-08-31 14:21:26,177 | INFO | Download successful | downloads/car/car_3.jpg
+2026-08-31 14:21:26,179 | INFO | Download attempt | #4 | https://cdni.autocarindia.com/ExtraImages/20241231023630_Jan+2025+Launches.jpg
+2026-08-31 14:21:26,877 | INFO | Download successful | downloads/car/car_4.jpg
+2026-08-31 14:21:26,879 | INFO | Download attempt | #5 | https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Superb-2024/11648/1712204642647/front-left-side-47.jpg
+2026-08-31 14:21:26,958 | INFO | Download successful | downloads/car/car_5.jpg
+2026-08-31 14:21:26,958 | INFO | Image download completed | successful=5 | requested=5
+2026-08-31 14:21:26,958 | INFO | All requested images downloaded successfully.
+2026-08-31 14:21:26,959 | INFO | Image Downloader finished.
